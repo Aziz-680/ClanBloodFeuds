@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = ClanBloodFeuds
+build_property.ProjectDir = D:\Games\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\ClanBloodFeuds\src\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

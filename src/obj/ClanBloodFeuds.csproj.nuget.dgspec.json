@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Games\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\ClanBloodFeuds\\src\\ClanBloodFeuds.csproj": {}
+  },
+  "projects": {
+    "D:\\Games\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\ClanBloodFeuds\\src\\ClanBloodFeuds.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Games\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\ClanBloodFeuds\\src\\ClanBloodFeuds.csproj",
+        "projectName": "ClanBloodFeuds",
+        "projectPath": "D:\\Games\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\ClanBloodFeuds\\src\\ClanBloodFeuds.csproj",
+        "packagesPath": "C:\\Users\\Lap\\.nuget\\packages\\",
+        "outputPath": "D:\\Games\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\ClanBloodFeuds\\src\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Lap\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net472"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net472": {
+            "framework": "net472",
+            "targetAlias": "net472",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "net472": {
+          "framework": "net472",
+          "targetAlias": "net472",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )",
+              "autoReferenced": true
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

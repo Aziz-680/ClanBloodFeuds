@@ -1,0 +1,9 @@
+D:\Games\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\ClanBloodFeuds\src\obj\Release\ClanBloodFeuds.csproj.AssemblyReference.cache
+D:\Games\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\ClanBloodFeuds\src\obj\Release\ClanBloodFeuds.GeneratedMSBuildEditorConfig.editorconfig
+D:\Games\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\ClanBloodFeuds\src\obj\Release\ClanBloodFeuds.AssemblyInfoInputs.cache
+D:\Games\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\ClanBloodFeuds\src\obj\Release\ClanBloodFeuds.AssemblyInfo.cs
+D:\Games\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\ClanBloodFeuds\src\obj\Release\ClanBloodFeuds.csproj.CoreCompileInputs.cache
+D:\Games\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\ClanBloodFeuds\bin\Win64_Shipping_Client\ClanBloodFeuds.dll
+D:\Games\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\ClanBloodFeuds\bin\Win64_Shipping_Client\ClanBloodFeuds.pdb
+D:\Games\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\ClanBloodFeuds\src\obj\Release\ClanBloodFeuds.dll
+D:\Games\Steam\steamapps\common\Mount & Blade II Bannerlord\Modules\ClanBloodFeuds\src\obj\Release\ClanBloodFeuds.pdb

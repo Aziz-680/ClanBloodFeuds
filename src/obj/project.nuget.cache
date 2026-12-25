@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "nEts1kja2UU=",
+  "success": true,
+  "projectFilePath": "D:\\Games\\Steam\\steamapps\\common\\Mount & Blade II Bannerlord\\Modules\\ClanBloodFeuds\\src\\ClanBloodFeuds.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Lap\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\Lap\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.3\\microsoft.netframework.referenceassemblies.net472.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
